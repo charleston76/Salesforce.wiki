@@ -1,5 +1,7 @@
 [Voltar para Salesforce - Ponto de partida](https://github.com/charleston76/Salesforce/wiki/home)
 
+Nesta página, estão contidos os primeiros passos dentro da plataforma.
+
 Trailhead - O jeito divertido de aprender
 
 O que é CRM
