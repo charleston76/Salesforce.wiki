@@ -2,7 +2,7 @@
 
 Nesta página, estão contidos os primeiros passos dentro da plataforma.
 
-Trailhead - O jeito divertido de aprender
+[Trailhead - O jeito divertido de aprender](https://github.com/charleston76/Salesforce/wiki/Trailhead)
 
 O que é CRM
 
