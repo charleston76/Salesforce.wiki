@@ -1,4 +1,4 @@
-[Voltar para Salesforce - Ponto de partida](https://github.com/charleston76/Salesforce/wiki/Salesforce---Ponto-de-partida)
+[Voltar para Salesforce - Ponto de partida](https://github.com/charleston76/Salesforce/wiki/home)
 
 Trailhead - O jeito divertido de aprender
 
