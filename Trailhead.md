@@ -1,6 +1,6 @@
 [Voltar para SFDC - Primeiros passos](https://github.com/charleston76/Salesforce/wiki/SFDC---Primeiros-passos)
 
-**Trailhead**</br>
+**Trailhead**</p>
 É a plataforma que disponibiliza de maneira grátis e divertida, um modo fácil  de aprender Salesforce.
 
 Todo o treinamento aqui realizado (ou quase todo) será baseado nos fundamentos, ensinamentos e práticas do trailhead.
