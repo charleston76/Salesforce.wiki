@@ -7,3 +7,5 @@ Nesta página, estão contidos os primeiros passos dentro da plataforma.
 O que é CRM
 
 O que é SFDC
+
+(ainda em construção gente, logo mais teremos mais conteúdo)
