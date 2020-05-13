@@ -8,4 +8,4 @@ O que é CRM
 
 O que é SFDC
 
-(ainda em construção gente, logo mais teremos mais conteúdo)
+(o código está sendo atualizado, mas a <b>parte documental ainda em construção galera</b>, logo mais teremos mais conteúdo)
